@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<courses xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="courses.xsd">
+<courses>
+    <course>
+        <title>Web Development</title>
+        <instructor>John Doe</instructor>
+        <price>4900</price>
+        <rating>4</rating>
+    </course>
+
+    <course>
+        <title>DSA</title>
+        <instructor>Jane Doe</instructor>
+        <price>5900</price>
+        <rating>5</rating>
+    </course>
+</courses>
